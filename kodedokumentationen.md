@@ -2,6 +2,6 @@
 ## dayData
 ## weekData
 ## myApp
-### DOM tag til app view. HTML element
+DOM tag til app view. HTML element
 # Functions
 ## initApp()
