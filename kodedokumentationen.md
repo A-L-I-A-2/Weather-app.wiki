@@ -1,6 +1,7 @@
 # Global variables
 ## dayData
 ## weekData
-## dayData
+## myApp
+### DOM tag til app view. HTML element
 # Functions
 ## initApp()
