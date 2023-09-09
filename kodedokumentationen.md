@@ -10,7 +10,7 @@
 
 # Functions
 ## initApp()
-`www`
+`www `
 ## locationData()
 `www`
 
