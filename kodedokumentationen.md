@@ -4,9 +4,13 @@
 ## weekData
 
 ## myApp
-DOM tag til app view. HTML element
+`DOM tag til app view. HTML element`
 
 ##currentViewTime
 
 # Functions
 ## initApp()
+
+##locationData()
+
+##fetchData()
