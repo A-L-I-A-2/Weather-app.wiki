@@ -10,19 +10,27 @@
 
 # Functions
 ## initApp()
-
+`www`
 ## locationData()
+`www`
 
 ## fetchData()
+`www`
 
 ## makeDayData()
+`www`
 
 ## makeWeekData()
+`www`
 
 ## makeTempData()
+`www`
 
 ## makeWeatherTypeData()
+`www`
 
 ## makeWindSpeedData()
+`www`
 
 ## makeSunsetData()
+`www`
