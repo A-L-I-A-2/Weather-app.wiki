@@ -6,5 +6,7 @@
 ## myApp
 DOM tag til app view. HTML element
 
+##currentViewTime
+
 # Functions
 ## initApp()
