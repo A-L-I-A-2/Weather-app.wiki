@@ -11,6 +11,6 @@
 # Functions
 ## initApp()
 
-##locationData()
+## locationData()
 
-##fetchData()
+## fetchData()
