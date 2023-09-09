@@ -14,3 +14,15 @@
 ## locationData()
 
 ## fetchData()
+
+## makeDayData()
+
+## makeWeekData()
+
+## makeTempData()
+
+## makeWeatherTypeData()
+
+## makeWindSpeedData()
+
+## makeSunsetData()
