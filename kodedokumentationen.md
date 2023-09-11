@@ -1,8 +1,13 @@
 # Global variables
 ## dayData
+* `Følgende skal gemmes i denne variabel:`
+* `Array med data for hver time`
+* Properties:> 
+here
 
 ## weekData
-
+* `Følgende skal gemmes i denne variabel:`
+* `Array med data objekter for hver dag`
 
 ##currentViewTime
 
@@ -17,7 +22,9 @@
 * `Kalder dataConversion med rå data, hvis ingen data kald error via catch`
 
 ## dataConversion()
-`Modater rawData`
+* `Modater rawData`
+* `Sender rawData til makeDayData() og opdatere dayData med resultatet`
+* `Sender `
 
 ## makeDayData()
 `www`
