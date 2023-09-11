@@ -37,7 +37,7 @@
 ## dataConversion()
 * `Modater rawData`
 * `Sender rawData til makeDayData() og opdatere dayData med resultatet`
-* `Sender `
+* `Sender rawData til `
 
 ## makeDayData()
 `www`
