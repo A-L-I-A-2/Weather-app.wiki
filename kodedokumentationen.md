@@ -1,9 +1,13 @@
 # Global variables
 ## dayData
-`* Følgende skal gemmes i denne variabel:`
+* `Følgende skal gemmes i denne variabel:`
 * `Array med data for hver time`
-* Properties:> 
-here
+* `Properties:`
+* `hour: number, time tal for data`
+* `temperature: number, fra data`
+* `windSpeed: number, vind hastighed fra data`
+* `windDirection: number,`
+
 
 ## weekData
 * `Følgende skal gemmes i denne variabel:`
