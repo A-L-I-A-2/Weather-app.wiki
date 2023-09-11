@@ -13,6 +13,7 @@
 `www`
 
 ## fetchData()
+* 
 `Henter al brugbar data til vejrAPI fra https://open-meteo.com/. 
  Kalder dataConversion med rå data, hvis ingen data kald error via catch`
 
