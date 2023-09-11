@@ -1,6 +1,5 @@
 # Global variables
 ## dayData
-`<pre>
 Skriv hvad der ønskes gemt i variablen eks. data fra api... format kommer senere
 Array med data for hver time.
 Properties:
@@ -10,7 +9,7 @@ feelsLike: number, feels like temp fra data.
 sunHeight: numver, fra 0.0 til 1 - solhøjde.
 windSpeed: number, vind hastighed fra data.
 windDirection: nunmer, vind retning i grader. 
-weatherCode: number, fra data baseret på int. weather codes.`
+weatherCode: number, fra data baseret på int. weather codes.
 * `Følgende skal gemmes i denne variabel:`
 * `Array med data for hver time`
 * `Properties:`
