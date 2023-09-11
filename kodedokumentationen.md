@@ -4,7 +4,6 @@
 * `Array med data for hver time`
 * `Properties:`
 * `hour: number, time tal for data`
-* `temperature: number, fra data`
 * `windSpeed: number, vind hastighed fra data`
 * `windDirection: number, vind retning i grader`
 * `weatherCode: number, fra data baseret på api vejr dokumentation`
@@ -17,6 +16,11 @@
 ## weekData
 * `Følgende skal gemmes i denne variabel:`
 * `Array med data objekter for hver dag`
+* `day: number, dato`
+* `temperature: number, fra data`
+* `weatherCode: number, fra data baseret på api vejr dokumentation`
+
+
 
 ##currentViewTime
 
