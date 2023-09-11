@@ -17,7 +17,7 @@
  Kalder dataConversion med rå data, hvis ingen data kald error via catch`
 
 ## dataConversion()
-`www`
+`Modater rawData`
 
 ## makeDayData()
 `www`
