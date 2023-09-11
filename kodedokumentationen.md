@@ -4,11 +4,9 @@
 * `Array med data for hver time`
 * `Properties:`
 * `hour: number, time tal for data`
+* `temperature: number, fra data`
 * `windSpeed: number, vind hastighed fra data`
 * `windDirection: number, vind retning i grader`
-* `weatherCode: number, fra data baseret på api vejr dokumentation`
-* `sunRise: number, tidsslet fra data`
-* `sunSet: number, tidsslet fra data`
 * `rain: number, i procent fra data`
 * `cloudCover: number, i procent fra data`
 * `visibility: number, i meter fra data`
@@ -19,6 +17,7 @@
 ## weekData
 * `Følgende skal gemmes i denne variabel:`
 * `Array med data objekter for hver dag`
+* `Properties:`
 * `day: number, dato`
 * `temperature: number, fra data`
 * `weatherCode: number, fra data baseret på api vejr dokumentation`
@@ -26,19 +25,29 @@
 ## tempData
 * `Følgende skal gemmes i denne variabel:`
 * `Array med data for hver time`
-* `det der kommer til at skulle være i temptratur skal også være humitity senere hen når vi kommer på desktop version`
+* `Properties:`
+* `temperature: number, fra data`
+* `humitity: number, i procent fra data`
+
 
 ## weatherTypeData
 * `Følgende skal gemmes i denne variabel:`
 * `Array med data for hver time`
+* `Properties:`
+* `weatherCode: number, fra data baseret på api vejr dokumentation`
 
 ## windSpeedData
 * `Følgende skal gemmes i denne variabel:`
 * `Array med data for hver time`
+* `Properties:`
+* ``
 
 ## sunData
 * `Følgende skal gemmes i denne variabel:`
 * `Array med data for hver time`
+* `Properties:`
+* `sunRise: number, tidsslet fra data`
+* `sunSet: number, tidsslet fra data`
 
 ## currentViewTime
 
