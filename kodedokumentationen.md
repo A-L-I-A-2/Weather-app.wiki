@@ -10,6 +10,9 @@
 * `sunRise: number, tidsslet fra data`
 * `sunSet: number, tidsslet fra data`
 * `rain: number, i procent fra data`
+* `cloudCover: number, i procent fra data`
+* `visibility: number, i meter fra data`
+
 
 
 
