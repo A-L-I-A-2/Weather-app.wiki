@@ -23,6 +23,12 @@
 * `temperature: number, fra data`
 * `weatherCode: number, fra data baseret på api vejr dokumentation`
 
+## tempData
+* `Følgende skal gemmes i denne variabel:`
+* `www`
+* `www`
+* `www`
+
 
 
 ##currentViewTime
