@@ -40,10 +40,18 @@
 ## dataConversion()
 * `Modater rawData`
 * `Sender rawData til makeDayData() og opdatere dayData med resultatet`
-* `Sender rawData til `
+* `Sender rawData til makeWeekData() og opdatere weekData med resultatet`
+* `Sender rawData til makeTempData() og opdatere tempData med resultatet`
+* `Sender rawData til makeWeatherTypeData() og opdatere weatherTypeData med resultatet`
+* `Sender rawData til makeWindSpeedData() og opdatere windSpeedData med resultatet`
+* `Sender rawData til makeSunData() og opdatere sunData med resultatet`
+* `Sender rawData til makeTempData() og opdatere tempData med resultatet`
+* `Opdaterer currentViewTime til 0`
 
 ## makeDayData()
-`www`
+* `Kræver modtaget data`
+* `Omsætter modtaget data til formatet beskrevet i dayData`
+* `Returnerer formateret data`
 
 ## makeWeekData()
 `www`
