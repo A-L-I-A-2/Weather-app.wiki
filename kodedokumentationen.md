@@ -53,8 +53,9 @@
 # Functions
 ## initApp()
 `www `
+
 ## locationData()
-`www`
+* `www`
 
 ## fetchData()
 * `Henter al brugbar data til vejrAPI fra https://open-meteo.com/.`
