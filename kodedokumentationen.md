@@ -9,7 +9,7 @@
 * `weatherCode: number, fra data baseret på api vejr dokumentation`
 * `sunRise: number, tidsslet fra data`
 * `sunSet: number, tidsslet fra data`
-* `rain: number, tal i procent fra data`
+* `rain: number, i procent fra data`
 
 
 
