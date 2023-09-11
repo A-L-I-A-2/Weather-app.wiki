@@ -1,6 +1,6 @@
 # Global variables
 ## dayData
-* `Følgende skal gemmes i denne variabel:`
+`* Følgende skal gemmes i denne variabel:`
 * `Array med data for hver time`
 * Properties:> 
 here
