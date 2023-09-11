@@ -25,9 +25,20 @@
 
 ## tempData
 * `Følgende skal gemmes i denne variabel:`
+* `Array med data for hver time`
 * `det der kommer til at skulle være i temptratur skal også være humitity senere hen når vi kommer på desktop version`
 
+## weatherTypeData
+* `Følgende skal gemmes i denne variabel:`
+* `Array med data for hver time`
 
+## windSpeedData
+* `Følgende skal gemmes i denne variabel:`
+* `Array med data for hver time`
+
+## sunData
+* `Følgende skal gemmes i denne variabel:`
+* `Array med data for hver time`
 
 ## currentViewTime
 
@@ -58,16 +69,27 @@
 * `Returnerer formateret data`
 
 ## makeWeekData()
-`www`
+* `Kræver modtaget data`
+* `Omsætter modtaget data til formatet beskrevet i weekData`
+* `Returnerer formateret data`
+
 
 ## makeTempData()
-`www`
+* `Kræver modtaget data`
+* `Omsætter modtaget data til formatet beskrevet i tempData`
+* `Returnerer formateret data`
 
 ## makeWeatherTypeData()
-`www`
+* `Kræver modtaget data`
+* `Omsætter modtaget data til formatet beskrevet i weatherTypeData`
+* `Returnerer formateret data`
 
 ## makeWindSpeedData()
-`www`
+* `Kræver modtaget data`
+* `Omsætter modtaget data til formatet beskrevet i windSpeedData`
+* `Returnerer formateret data`
 
 ## makeSunsetData()
-`www`
+* `Kræver modtaget data`
+* `Omsætter modtaget data til formatet beskrevet i sunData`
+* `Returnerer formateret data`
