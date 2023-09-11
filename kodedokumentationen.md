@@ -25,13 +25,11 @@
 
 ## tempData
 * `Følgende skal gemmes i denne variabel:`
-* `www`
-* `www`
-* `www`
+* `det der kommer til at skulle være i temptratur skal også være humitity senere hen når vi kommer på desktop version`
 
 
 
-##currentViewTime
+## currentViewTime
 
 # Functions
 ## initApp()
