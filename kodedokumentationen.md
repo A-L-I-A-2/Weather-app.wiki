@@ -5,8 +5,6 @@
 * `Properties:`
 * `hour: number, time tal for data`
 * `temperature: number, fra data`
-* `windSpeed: number, vind hastighed fra data`
-* `windDirection: number, vind retning i grader`
 * `rain: number, i procent fra data`
 * `cloudCover: number, i procent fra data`
 * `visibility: number, i meter fra data`
@@ -40,7 +38,8 @@
 * `Følgende skal gemmes i denne variabel:`
 * `Array med data for hver time`
 * `Properties:`
-* ``
+* `windSpeed: number, vind hastighed fra data`
+* `windDirection: number, vind retning i grader`
 
 ## sunData
 * `Følgende skal gemmes i denne variabel:`
