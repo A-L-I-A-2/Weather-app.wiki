@@ -5,6 +5,7 @@
 * `Properties:`
 * `hour: number, time tal for data`
 * `temperature: number, fra data`
+* `weatherCode: number, fra data baseret på api vejr dokumentation`
 * `rain: number, i procent fra data`
 * `cloudCover: number, i procent fra data`
 * `visibility: number, i meter fra data`
