@@ -1,5 +1,5 @@
--- indsæt billede --
 
-![image](https://github.com/A-L-I-A-2/Weather-app/assets/141730453/11fde792-bf22-4289-b75c-7afff09b0be5)
+![image](https://github.com/A-L-I-A-2/Weather-app/assets/141730453/3733cda6-54ec-4e78-b499-c44f06614627)
+
 
 
